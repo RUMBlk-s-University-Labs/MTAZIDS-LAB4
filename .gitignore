@@ -1,0 +1,11 @@
+imdb-data/
+imdb-results/
+.venv/
+__pycache__/
+shots/
+.idea/
+*.docx
+spark-tmp/
+logs/
+charts/
+build_report.py
